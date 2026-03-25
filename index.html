@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>내 첫 번째 아이디어</title>
+    <style>
+        /* Modern Korean Font */
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+        body, html {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+            /* Deep, immersive dark background to make the blue pop */
+            background: radial-gradient(circle at center, #0f172a 0%, #020617 100%);
+            color: #333;
+            overflow: hidden;
+        }
+
+        .glass-panel {
+            text-align: center;
+            padding: 5rem 7rem;
+            border-radius: 30px;
+            background: rgba(15, 23, 42, 0.4);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(56, 189, 248, 0.15); /* subtle blue border */
+            transform: scale(0.95);
+            opacity: 0;
+            animation: popIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            transition: all 0.4s ease;
+        }
+
+        .glass-panel:hover {
+            transform: scale(0.98) translateY(-5px);
+            box-shadow: 0 20px 50px 0 rgba(14, 165, 233, 0.2);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+
+        h1 {
+            font-size: 6.5rem; /* Made the text much bigger */
+            font-weight: 800;
+            margin: 0;
+            /* Stunning bright blue gradient for the text */
+            background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0px 4px 40px rgba(56, 189, 248, 0.3);
+            letter-spacing: -3px;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        @keyframes popIn {
+            0% {
+                transform: scale(0.8) translateY(40px);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1) translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        /* Floating background shapes blending with blue */
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            z-index: -1;
+            animation: float 10s ease-in-out infinite;
+        }
+
+        .shape-1 {
+            width: 700px;
+            height: 700px;
+            top: -200px;
+            left: -200px;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.08) 0%, rgba(56, 189, 248, 0) 70%);
+            animation-delay: 0s;
+        }
+
+        .shape-2 {
+            width: 900px;
+            height: 900px;
+            bottom: -300px;
+            right: -250px;
+            background: radial-gradient(circle, rgba(2, 132, 199, 0.08) 0%, rgba(2, 132, 199, 0) 70%);
+            animation-delay: -5s;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-40px) scale(1.05); }
+            100% { transform: translateY(0px) scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="glass-panel">
+        <h1>내 첫 번째 아이디어</h1>
+    </div>
+</body>
+</html>
